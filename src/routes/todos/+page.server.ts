@@ -1,5 +1,5 @@
-import { Actions, error, redirect } from '@sveltejs/kit';
-import type { PageServerLoad } from './$types';
+import { error, redirect } from '@sveltejs/kit';
+import type { PageServerLoad, Actions } from './$types';
 import {db, EJSON} from '#lib/mongo_db.js'
 
 export const load: PageServerLoad = async ({ locals }) => {
@@ -20,11 +20,11 @@ export const actions = {
         const data = await request.formData();
         const user_id = locals.user.id;
 
-        try {
-            db.collection("tasks").updateOne(
-                {_id: new ObjectId(formData.get('id')?.toString()), user: user_id},
-                { $set: { description: formData.get('description')?.toString(), updatedAt: new Date() } }
-            )
-        }
+        //try {
+        //    db.collection("tasks").updateOne(
+        //        {_id: new ObjectId(formData.get('id')?.toString()), user: user_id},
+        //        { $set: { description: formData.get('description')?.toString(), updatedAt: new Date() } }
+        //    )
+        //}
     },
 } satisfies Actions;
