@@ -40,4 +40,4 @@
 <p>Confirm Password</p>
 <input type="text" bind:value={pass2} placeholder="Same password as above">
 <button onclick={signup}>Create Account</button>
-<
+<a href="login">Already have an account? Login!</a>

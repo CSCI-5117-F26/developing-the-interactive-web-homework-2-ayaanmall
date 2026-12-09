@@ -1,6 +1,6 @@
 <script lang="ts">
     import { authClient } from '#lib/auth.client.ts';
-    import Logout from "../../components/Logout.svelte";
+    import Logout from "../../../components/Logout.svelte";
 
 	import { goto } from "$app/navigation";
 	import { resolve } from "$app/paths";
